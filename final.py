@@ -1,8 +1,8 @@
 # Run:
-# python -m manim -pql first.py video
+# python -m manim -pql final.py video
 #
 # Higher quality:
-# python -m manim -pqh first.py video
+# python -m manim -pqh final.py video
 
 from manim import *
 import random
