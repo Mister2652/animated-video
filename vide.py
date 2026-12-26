@@ -1,5 +1,5 @@
 # Run using:
-# python -m manim -pql first.py video
+# python -m manim -pql vide.py video
 
 from manim import *
 import random
